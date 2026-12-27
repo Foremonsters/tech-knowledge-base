@@ -1,2 +1,32 @@
-# tech-knowledge-base
-Personal knowledge base for semiconductor, electronics, engineering and AI.
+# 技术知识库
+
+个人学习资料与工程笔记，关注半导体器件、模拟及集成电路、硬件系统、AI 与科研。
+
+## 资源入口
+
+- [优质图文网站与教程](resources/websites.md)：适合按知识点学习的中文及英文资料。
+- [实验与演示视频](resources/videos.md)：用于验证和直观理解现象，按主题选择观看。
+- [更新日志](CHANGELOG.md)：按日期查找每天新增、补充或修订的内容。
+
+## 专题笔记
+
+| 方向 | 专题 |
+|---|---|
+| 硬件基础 | [实际电容](hardware/capacitor-nonidealities.md) · [实际电感](hardware/inductor-nonidealities.md) · [测量与探头寄生参数](hardware/measurement-parasitics.md) |
+| 半导体器件 | [二极管反向恢复](semiconductor/diode-reverse-recovery.md) · [MOSFET 非理想性](semiconductor/mosfet-nonidealities.md) |
+| 模拟电路 | [实际运算放大器](circuits/opamp-nonidealities.md) |
+| AI 与工具 | [分类入口](ai-and-tools/README.md) |
+| 科研 | [分类入口](research/README.md) |
+
+## 如何使用
+
+1. 点击资源链接，先阅读核心现象和原文曲线。
+2. 再读相应专题笔记，联系理想模型、实际结构、非理想参数与工程后果。
+3. 用仿真或低压实验验证。图片为原创定性示意图，除非注明，不代表实测数据。
+4. 下次补充时只追加新内容，保留旧日期；查找历史可查看更新日志和 Git 提交记录。
+
+[笔记模板](templates/note.md) · [图文维护规则](AGENTS.md)
+
+
+---
+*更新时间：2026-12-27（北京时间）*
