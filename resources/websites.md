@@ -28,3 +28,14 @@
 
 ---
 *更新时间：2026-12-27（北京时间）*
+
+## 高速PCB与信号完整性
+
+- [TI High Speed Layout Guidelines](https://www.ti.com/lit/an/scaa082a/scaa082a.pdf)：高速回流、参考平面、叠层及反射。
+- [ADI：模数混合 PCB 布局指南](https://www.analog.com/en/resources/analog-dialogue/articles/what-are-the-basic-guidelines-for-layout-design-of-mixed-signal-pcbs.html)：模拟与数字分区、接地选择。
+- [LearnEMC 设计指南](https://learnemc.com/the-most-important-emc-design-guidelines)：回路面积、参考面与噪声耦合。
+- [嘉立创阻抗计算器](https://jlcpcb.com/pcb-impedance-calculator) · [Altium 受控阻抗布线](https://www.altium.com/documentation/altium-designer/pcb/high-speed-design/interactively-routing-controlled-impedance) · [DigiKey 载流线宽计算器](https://www.digikey.com/en/resources/conversion-calculators/conversion-calculator-pcb-trace-width)：把设计参数转成工程工具设置。
+- 学习次序及更多教材、社区讨论见[专题索引](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/README.md)。
+
+---
+*更新时间：2026-12-29（北京时间）*

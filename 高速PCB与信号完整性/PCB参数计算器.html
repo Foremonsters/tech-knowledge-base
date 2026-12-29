@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCB 参数计算器 · 高速PCB与信号完整性</title>
+<style>
+:root{color-scheme:light;--ink:#1f2937;--muted:#526175;--border:#d9e2ed;--accent:#145e9a;--paper:#f1f5f9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif;color:var(--ink)}
+main{max-width:1040px;margin:auto;padding:32px 20px}
+h1{font-size:clamp(1.6rem,4vw,2.4rem);line-height:1.2;margin:0 0 8px}
+h2{font-size:1.25rem;margin:0 0 10px}p{margin:8px 0}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+section{background:#fff;border:1px solid var(--border);border-radius:14px;padding:22px;min-width:0}
+.field{margin:14px 0;display:grid;gap:4px}label{font-weight:600}
+input{border:1px solid #9caec0;border-radius:7px;width:100%;font:inherit;padding:9px;color:var(--ink);background:white}
+input:invalid{border-color:#b42318}
+:focus-visible{outline:3px solid #2275b8;outline-offset:2px}
+small,.muted{font-size:.9rem;color:var(--muted)}
+.results{background:#e9f2fb;border-radius:9px;padding:15px;margin:15px 0}
+output{font-size:1.6rem;font-weight:700;color:#154e80;display:block;font-variant-numeric:tabular-nums}
+.result-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+button{background:white;color:var(--accent);border:1px solid var(--accent);border-radius:8px;padding:8px 14px;font:inherit;cursor:pointer}
+button:hover{background:#edf6ff}
+.limit{border-left:3px solid #bf842f;background:#fff9e9;padding:10px 13px;margin-top:15px;font-size:.9rem}
+footer{color:var(--muted);margin-top:18px;font-size:.9rem}
+@media(max-width:720px){.cards{grid-template-columns:1fr}main{padding:22px 12px}}
+</style>
+</head>
+<body>
+<main>
+<h1>PCB 参数计算器</h1>
+<p class="muted">数值实验：每次只改变一个参数，观察阻抗或估算线宽如何变化。所有计算在本地完成。</p>
+<div class="cards">
+<section aria-labelledby="microtitle">
+<h2 id="microtitle">01　微带线特性阻抗</h2>
+<p class="muted">单端、均匀介质、忽略铜厚的近似模型。</p>
+<div class="field"><label for="w">线宽 W（mm）</label><input type="number" id="w" min="0.02" max="5" step="any" value="0.30" required><small>0.02–5 mm；加宽通常降低阻抗。</small></div>
+<div class="field"><label for="h">距参考面介质厚度 H（mm）</label><input type="number" id="h" min="0.02" max="3" step="any" value="0.15" required><small>0.02–3 mm；增大间距通常提高阻抗。</small></div>
+<div class="field"><label for="er">相对介电常数 εᵣ</label><input type="number" id="er" min="1.1" max="15" step="any" value="4.2" required><small>1.1–15；增大介电常数通常降低阻抗。</small></div>
+<div class="results" aria-live="polite"><span>近似特性阻抗 Z₀</span><output id="z">49.9 Ω</output><p id="ratio" class="muted"></p></div>
+<button type="button" id="reset-micro">恢复基准参数</button>
+<p class="limit">未计入铜厚、阻焊、频率依赖损耗、粗糙度；极端几何比例下误差可能较大。不用于带状线、差分对或共面波导；生产前按制造商叠层与场求解器确认。</p>
+</section>
+<section aria-labelledby="tracetitle">
+<h2 id="tracetitle">02　铜重、温升与载流线宽</h2>
+<p class="muted">IPC-2221 常见经验拟合，外层与内层并列估算。</p>
+<div class="field"><label for="current">持续电流 I（A）</label><input type="number" id="current" min="0.01" max="20" step="any" value="1" required><small>0.01–20 A；电流增大，需要更大截面积。</small></div>
+<div class="field"><label for="oz">铜重（oz/ft²）</label><input type="number" id="oz" min="0.25" max="4" step="any" value="1" required><small>0.25–4 oz/ft²；1 oz/ft² 约等于 35 μm。</small></div>
+<div class="field"><label for="temp">允许温升 ΔT（℃）</label><input type="number" id="temp" min="1" max="50" step="any" value="10" required><small>1–50℃；指相对环境的温差，不是工作温度。</small></div>
+<div class="results" aria-live="polite"><div class="result-row"><div><span>外层估算线宽</span><output id="outer">0.300 mm</output></div><div><span>内层估算线宽</span><output id="inner">0.781 mm</output></div></div><p id="thick" class="muted"></p></div>
+<button type="button" id="reset-trace">恢复基准参数</button>
+<p class="limit">早期经验模型，不能保证实际温升。周围铜面积、散热、过孔、局部缩颈、成品铜厚和制程限制都会影响结果。</p>
+</section>
+</div>
+<noscript><p class="limit">交互功能需要启用 JavaScript；基准结果仍可参考，其他取值见专题 Markdown 中的静态表格。</p></noscript>
+<footer>2026-12-29（北京时间） · 教学估算，非实测或制板下单依据。公式及参考资料详见专题第 04、06 章。</footer>
+</main>
+<script>
+function microstrip(w,h,e){
+  const u=w/h;
+  const ee=(e+1)/2+(e-1)/2*(1/Math.sqrt(1+12/u)+(u<1?0.04*(1-u)**2:0));
+  const z=u<1?60/Math.sqrt(ee)*Math.log(8/u+u/4):120*Math.PI/(Math.sqrt(ee)*(u+1.393+0.667*Math.log(u+1.444)));
+  return {z,ee,u};
+}
+function traceWidth(i,oz,dt,k){
+  return Math.pow(i/(k*Math.pow(dt,.44)),1/.725)/(35*oz/25.4)*.0254;
+}
+const $=id=>document.getElementById(id);
+function values(ids){
+  const inputs=ids.map($);
+  return inputs.every(x=>x.validity.valid&&x.value!=="")?inputs.map(x=>Number(x.value)):null;
+}
+function updateMicro(){
+  const v=values(["w","h","er"]);
+  if(!v){$("z").textContent="—";$("ratio").textContent="请检查三个输入值的范围。";return;}
+  const {z,ee,u}=microstrip(...v);
+  $("z").textContent=z.toFixed(1)+" Ω";
+  $("ratio").textContent="W/H = "+u.toFixed(2)+"；有效介电常数 ≈ "+ee.toFixed(2);
+}
+function updateTrace(){
+  const v=values(["current","oz","temp"]);
+  if(!v){$("outer").textContent="—";$("inner").textContent="—";$("thick").textContent="请检查三个输入值的范围。";return;}
+  const [i,oz,dt]=v;
+  $("outer").textContent=traceWidth(i,oz,dt,.048).toFixed(3)+" mm";
+  $("inner").textContent=traceWidth(i,oz,dt,.024).toFixed(3)+" mm";
+  $("thick").textContent="名义铜厚："+(35*oz).toFixed(1)+" μm";
+}
+for(const id of ["w","h","er"]){$(id).addEventListener("input",updateMicro);}
+for(const id of ["current","oz","temp"]){$(id).addEventListener("input",updateTrace);}
+$("reset-micro").addEventListener("click",()=>{["w","h","er"].forEach((id,i)=>$(id).value=[.3,.15,4.2][i]);updateMicro();});
+$("reset-trace").addEventListener("click",()=>{["current","oz","temp"].forEach((id,i)=>$(id).value=[1,1,10][i]);updateTrace();});
+updateMicro();updateTrace();
+</script>
+</body>
+</html>

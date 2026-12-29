@@ -14,3 +14,13 @@
 
 ---
 *更新时间：2026-12-27（北京时间）*
+
+## 高速PCB与信号完整性
+
+| 视频 | 看点 | 对应笔记 |
+|---|---|---|
+| [Phil's Lab #56：PCB Stack-Up and Build-Up](https://fedevel.com/blog/pcb-stack-up-and-build-up-phils-lab-56) | PCB制造叠层、介质与参考平面 | [六层PCB叠层与换层](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/05-%E5%85%AD%E5%B1%82PCB%E5%8F%A0%E5%B1%82%E4%B8%8E%E6%8D%A2%E5%B1%82.md) |
+| [Phil's Lab #64：PCB Design for EMI & SI](https://fedevel.com/blog/pcb-design-for-emi-si-phils-lab-64) | 电磁场、上升时间、参考层与换层 | [高频回流与跨分割](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/02-%E9%AB%98%E9%A2%91%E5%9B%9E%E6%B5%81%E4%B8%8E%E8%B7%A8%E5%88%86%E5%89%B2.md) |
+
+---
+*更新时间：2026-12-29（北京时间）*
