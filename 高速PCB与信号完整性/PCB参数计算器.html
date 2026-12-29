@@ -53,9 +53,20 @@ footer{color:var(--muted);margin-top:18px;font-size:.9rem}
 <button type="button" id="reset-trace">恢复基准参数</button>
 <p class="limit">早期经验模型，不能保证实际温升。周围铜面积、散热、过孔、局部缩颈、成品铜厚和制程限制都会影响结果。</p>
 </section>
+<section aria-labelledby="difftitle">
+<h2 id="difftitle">03　差分阻抗与 3H 隔离间距</h2>
+<p class="muted">TI 边缘耦合微带线近似式。Z₀ 独立输入，便于单独观察对内耦合项；S 与 H 使用相同单位。</p>
+<div class="field"><label for="diff-s">对内间距 S（mil）</label><input type="number" id="diff-s" min="0.5" max="100" step="any" value="4" required><small>同一差分对内部 P、N 的铜边间距。</small></div>
+<div class="field"><label for="diff-h">参考面高度 H（mil）</label><input type="number" id="diff-h" min="0.5" max="100" step="any" value="4" required><small>走线到连续参考平面的介质厚度。</small></div>
+<div class="field"><label for="diff-z0">孤立单端阻抗 Z₀（Ω）</label><input type="number" id="diff-z0" min="10" max="200" step="any" value="50" required><small>为独立变量；真实 H 变化时请重新计算 Z₀。</small></div>
+<div class="results" aria-live="polite"><div class="result-row"><div><span>近似差分阻抗</span><output id="diff-z">81.6 Ω</output></div><div><span>3H 隔离间距</span><output id="diff-d">12.0 mil</output></div></div><p id="diff-ratio" class="muted">S/H = 1.00；3H = 0.3048 mm。</p></div>
+<button type="button" id="reset-diff">恢复基准参数</button>
+<p class="limit">3H 是两组差分对之间或差分对与干扰线之间的隔离经验，不是差分对内间距。该阻抗公式仅用于边缘耦合微带线原理教学；极端尺寸比例误差可能很大，不替代场求解、板厂参数及串扰验证。</p>
+<p class="muted"><a href="https://www.ti.com/lit/ug/snla187/snla187.pdf#page=39">TI LVDS Owner's Manual, Figure 5-1</a></p>
+</section>
 </div>
 <noscript><p class="limit">交互功能需要启用 JavaScript；基准结果仍可参考，其他取值见专题 Markdown 中的静态表格。</p></noscript>
-<footer>2026-12-29（北京时间） · 教学估算，非实测或制板下单依据。公式及参考资料详见专题第 04、06 章。</footer>
+<footer>2026-12-29（北京时间） · 教学估算，非实测或制板下单依据。公式、差分间距及参考资料详见专题第 04、06 章。</footer>
 </main>
 <script>
 function microstrip(w,h,e){
@@ -92,6 +103,18 @@ for(const id of ["current","oz","temp"]){$(id).addEventListener("input",updateTr
 $("reset-micro").addEventListener("click",()=>{["w","h","er"].forEach((id,i)=>$(id).value=[.3,.15,4.2][i]);updateMicro();});
 $("reset-trace").addEventListener("click",()=>{["current","oz","temp"].forEach((id,i)=>$(id).value=[1,1,10][i]);updateTrace();});
 updateMicro();updateTrace();
+function updateDiff(){
+  const v=values(["diff-s","diff-h","diff-z0"]);
+  if(!v){$("diff-z").textContent="—";$("diff-d").textContent="—";$("diff-ratio").textContent="请检查三个输入值的范围。";return;}
+  const [s,h,z0]=v;
+  const ratio=s/h, zd=2*z0*(1-.48*Math.exp(-.96*ratio)), d=3*h;
+  $("diff-z").textContent=zd.toFixed(1)+" Ω";
+  $("diff-d").textContent=d.toFixed(1)+" mil";
+  $("diff-ratio").textContent="S/H = "+ratio.toFixed(2)+"；3H = "+(d*.0254).toFixed(4)+" mm。";
+}
+for(const id of ["diff-s","diff-h","diff-z0"]){$(id).addEventListener("input",updateDiff);}
+$("reset-diff").addEventListener("click",()=>{["diff-s","diff-h","diff-z0"].forEach((id,i)=>$(id).value=[4,4,50][i]);updateDiff();});
+updateDiff();
 </script>
 </body>
 </html>

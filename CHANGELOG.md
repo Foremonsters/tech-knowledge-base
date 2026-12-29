@@ -4,6 +4,8 @@
 
 ## 2026-12-29
 
+- 补充高速 PCB 第 04 章[传输线与受控阻抗：差分阻抗、3H 间距与串扰](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/04-%E4%BC%A0%E8%BE%93%E7%BA%BF%E4%B8%8E%E5%8F%97%E6%8E%A7%E9%98%BB%E6%8A%97.md)，新增[差分对间距几何](assets/images/pcb-differential-pair-spacing.svg)、[参考平面高度与电磁场扩展](assets/images/pcb-reference-plane-field-spread.svg)、[差分阻抗耦合曲线](assets/images/pcb-differential-impedance-ratio.svg)三幅原创图；扩充静态参数表及离线计算器，更新分类索引。
+
 - 新建[高速PCB与信号完整性](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/README.md)专题：七章笔记、六幅原创 SVG 示意图、微带线阻抗和铜厚载流量静态对照表，以及[离线交互计算器](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/PCB%E5%8F%82%E6%95%B0%E8%AE%A1%E7%AE%97%E5%99%A8.html)；补充厂商教程、视频及工程社区讨论索引，更新首页分类索引。
 - 新增半导体工艺专题[薄膜沉积技术（CVD、PVD与ALD）](%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%A5%E8%89%BA/%E8%96%84%E8%86%9C%E6%B2%89%E7%A7%AF%E6%8A%80%E6%9C%AF%EF%BC%88CVD%E3%80%81PVD%E4%B8%8EALD%EF%BC%89.md)，配套四幅原创图：[CVD流程](assets/images/cvd-deposition-flow.svg)、[PVD蒸发与溅射](assets/images/pvd-deposition-mechanisms.svg)、[ALD四步循环](assets/images/ald-deposition-cycle.svg)及[沟槽台阶覆盖对比](assets/images/deposition-step-coverage.svg)；补充适用条件、优缺点、工程选型及 MOS 栅介质联系，更新首页索引。
 - 新增半导体工艺专题[扩散与离子注入](%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%A5%E8%89%BA/%E6%89%A9%E6%95%A3%E4%B8%8E%E7%A6%BB%E5%AD%90%E6%B3%A8%E5%85%A5.md)与[退火与杂质激活](%E5%8D%8A%E5%AF%BC%E4%BD%93%E5%B7%A5%E8%89%BA/%E9%80%80%E7%81%AB%E4%B8%8E%E6%9D%82%E8%B4%A8%E6%BF%80%E6%B4%BB.md)，配套五幅原创示意图：[扩散剖面流程](assets/images/dopant-diffusion-flow.svg)、[离子注入流程](assets/images/ion-implantation-flow.svg)、[浓度深度分布](assets/images/dopant-depth-profiles.svg)、[退火晶格与激活](assets/images/annealing-activation-lattice.svg)、[热预算与再扩散](assets/images/annealing-thermal-budget.svg)；补充工程参数、模型和思考问题，更新首页索引。

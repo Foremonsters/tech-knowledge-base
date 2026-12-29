@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-labelledby="title desc">
+<title id="title">参考平面高度与边缘电场的横向扩展</title><desc id="desc">相同宽度的信号走线分别位于较近和较远的地平面上方，右图边缘电场的扩展范围更宽。两幅图仅作定性教学示意。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",Arial,sans-serif;fill:#23354b}.title{font-size:24px;font-weight:700}.heading{font-size:18px;font-weight:700}.label{font-size:16px}.small{font-size:14px}.tiny{font-size:12px}.dim{fill:none;stroke:#185fa7;stroke-width:1.6}.field{fill:none;stroke:#308acf;stroke-width:2.3;stroke-linecap:round}.ground{fill:#36866d}.trace{fill:#c88639;stroke:#9c641f;stroke-width:1}.note{fill:#526175}</style><defs><marker id="arr" orient="auto-start-reverse" markerWidth="7" markerHeight="7" refX="6" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#185fa7"/></marker><marker id="end" orient="auto" markerWidth="6" markerHeight="6" refX="5" refY="3"><path d="M0 0 L6 3 L0 6Z" fill="#308acf"/></marker></defs>
+<rect width="920" height="470" rx="16" fill="#fff"/>
+<text x="460" y="40" class="title" text-anchor="middle">电磁场向周围扩散的范围</text><text x="460" y="66" class="small note" text-anchor="middle">同样线宽；比较较近与较远的参考平面（定性示意）</text>
+<rect x="26" y="86" width="425" height="326" rx="12" fill="#f6f9fc" stroke="#dce5ed"/>
+<rect x="469" y="86" width="425" height="326" rx="12" fill="#f6f9fc" stroke="#dce5ed"/>
+<text x="238" y="114" text-anchor="middle" class="heading">H 较小 · 场分布更集中</text><text x="682" y="114" text-anchor="middle" class="heading">H 较大 · 横向扩展更宽</text>
+<rect x="46" y="162" width="385" height="75" fill="#e6f1f7"/><rect x="489" y="162" width="385" height="161" fill="#e6f1f7"/>
+<path d="M178 157 C146 172 136 192 132 237 L344 237 C340 192 330 172 298 157Z" fill="#70b5eb" opacity=".20"/>
+<path d="M624 157 C554 168 511 236 498 323 L867 323 C854 236 810 168 740 157Z" fill="#70b5eb" opacity=".20"/>
+<rect x="208" y="149" width="60" height="13" class="trace"/><rect x="652" y="149" width="60" height="13" class="trace"/>
+<text x="238" y="140" class="small" text-anchor="middle">信号铜线</text><text x="682" y="140" class="small" text-anchor="middle">信号铜线</text>
+<g class="field" marker-end="url(#end)">
+<path d="M214 162 Q178 172 156 234"/><path d="M222 162 Q203 191 194 234"/><path d="M238 162 V234"/><path d="M254 162 Q273 191 282 234"/><path d="M262 162 Q298 172 320 234"/>
+<path d="M655 162 Q552 178 508 320"/><path d="M662 162 Q577 210 559 320"/><path d="M672 162 Q637 220 629 320"/><path d="M682 162 V320"/><path d="M692 162 Q727 220 735 320"/><path d="M702 162 Q787 210 805 320"/><path d="M709 162 Q812 178 856 320"/>
+</g>
+<rect x="46" y="237" width="385" height="14" rx="2" class="ground"/><rect x="489" y="323" width="385" height="14" rx="2" class="ground"/>
+<path d="M66 166 V233" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="82" y="204" class="heading" style="fill:#185fa7">H₁</text>
+<path d="M520 166 V319" class="dim" marker-start="url(#arr)" marker-end="url(#arr)"/><text x="537" y="247" class="heading" style="fill:#185fa7">H₂</text>
+<text x="238" y="272" class="small" text-anchor="middle" style="fill:#25745f">GND（更窄的回流分布）</text><text x="682" y="357" class="small" text-anchor="middle" style="fill:#25745f">GND（更宽的回流分布）</text>
+<path d="M132 286 H344" stroke="#b76919" stroke-width="3" stroke-linecap="round"/><path d="M498 371 H867" stroke="#b76919" stroke-width="3" stroke-linecap="round"/>
+<text x="238" y="309" class="small" text-anchor="middle" style="fill:#a55a12">较小的横向影响范围</text><text x="682" y="395" class="small" text-anchor="middle" style="fill:#a55a12">较大的横向影响范围</text>
+<text x="238" y="352" class="label" text-anchor="middle">相邻走线耦合通常更弱</text><text x="238" y="378" class="small note" text-anchor="middle">允许的隔离间距通常更小</text>
+<text x="460" y="442" class="small note" text-anchor="middle">蓝线：示意电场线；浅蓝区：定性扩展区域（不是场强等值线或仿真边界）。</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-labelledby="title desc">
+<title id="title">差分对内部间距和差分对之间的隔离间距</title><desc id="desc">两组微带差分对与下方地平面，区分对内间距 S、对间距 D、线宽 W、参考平面距离 H，以及 3H 的含义。</desc>
+<style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",Arial,sans-serif;fill:#23354b}.title{font-size:24px;font-weight:700}.heading{font-size:18px;font-weight:700}.label{font-size:16px}.small{font-size:14px}.tiny{font-size:12px}.dim{fill:none;stroke:#185fa7;stroke-width:1.6}.field{fill:none;stroke:#308acf;stroke-width:2.3;stroke-linecap:round}.ground{fill:#36866d}.trace{fill:#c88639;stroke:#9c641f;stroke-width:1}.note{fill:#526175}</style><defs><marker id="a" orient="auto-start-reverse" markerWidth="7" markerHeight="7" refX="6" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#185fa7"/></marker><marker id="b" orient="auto-start-reverse" markerWidth="7" markerHeight="7" refX="6" refY="3.5"><path d="M0 0 L7 3.5 L0 7Z" fill="#b76919"/></marker></defs>
+<rect width="920" height="470" rx="16" fill="#fff"/><text x="460" y="40" class="title" text-anchor="middle">差分布线中的三种距离：S、D、H</text>
+<text x="460" y="69" class="small note" text-anchor="middle">微带线横截面 · 距离均以铜边缘为示意基准</text>
+<rect x="80" y="184" width="760" height="164" rx="4" fill="#e9f3fa"/><text x="460" y="313" class="label note" text-anchor="middle">介质层（FR-4 等）</text>
+<rect x="80" y="348" width="760" height="20" rx="3" class="ground"/>
+<text x="460" y="393" text-anchor="middle" class="heading" style="fill:#25745f">连续 GND 参考平面</text>
+<rect x="165" y="171" width="55" height="13" class="trace"/><rect x="295" y="171" width="55" height="13" class="trace"/>
+<rect x="580" y="171" width="55" height="13" class="trace"/><rect x="710" y="171" width="55" height="13" class="trace"/>
+<text x="192.5" y="160" text-anchor="middle" class="label">P₁</text><text x="322.5" y="160" text-anchor="middle" class="label">N₁</text>
+<text x="607.5" y="160" text-anchor="middle" class="label">P₂</text><text x="737.5" y="160" text-anchor="middle" class="label">N₂</text>
+<path d="M165 136 V115 M350 136 V115 M165 115 H350" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="257.5" y="103" text-anchor="middle" class="small">差分对 1</text>
+<path d="M580 136 V115 M765 136 V115 M580 115 H765" fill="none" stroke="#64748b" stroke-width="1.5"/>
+<text x="672.5" y="103" text-anchor="middle" class="small">差分对 2</text>
+<path d="M220 184 V230 M295 184 V230 M224 221 H291" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="257.5" y="248" text-anchor="middle" class="heading" style="fill:#185fa7">S</text><text x="257.5" y="269" class="small" text-anchor="middle">对内间距</text>
+<path d="M165 184 V204 M220 184 V204 M169 198 H216" class="dim" marker-start="url(#a)" marker-end="url(#a)"/><text x="192.5" y="218" class="small" text-anchor="middle" style="fill:#185fa7">W</text>
+<path d="M350 171 V140 M580 171 V140 M354 140 H576" stroke="#b76919" stroke-width="2" fill="none" marker-start="url(#b)" marker-end="url(#b)"/>
+<text x="465" y="129" class="heading" text-anchor="middle" style="fill:#a55a12">D ≥ 3H</text><text x="465" y="162" text-anchor="middle" class="small">两对间的隔离间距</text>
+<path d="M792 184 H818 M792 348 H818 M807 188 V344" class="dim" marker-start="url(#a)" marker-end="url(#a)"/>
+<text x="829" y="270" class="heading" style="fill:#185fa7">H</text>
+<rect x="80" y="414" width="760" height="38" rx="8" fill="#fff4e6"/><text x="460" y="439" class="label" text-anchor="middle" style="fill:#8a4a10">3H 是隔离布线的经验规则，不是要求差分对内部 S ≥ 3H。</text>
+</svg>
