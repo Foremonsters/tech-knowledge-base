@@ -256,6 +256,10 @@ $$\Gamma_L=\frac{Z_L-Z_0}{Z_L+Z_0}$$
 - [IBIS Open Forum — IBIS Modeling Cookbook §5.1.3.10](https://www.ibis.org/cookbook/cookbook-v4.pdf#page=57)：[Ramp] 中 20%–80% 定义、模型负载和波形表。
 - [TI — High Speed Layout Guidelines](https://www.ti.com/lit/an/scaa082a/scaa082a.pdf)：工程布线规则及相关机制。
 
+## 补充图解：为什么端接能改变振铃？
+
+[10-传输线反射与波形叠加](10-%E4%BC%A0%E8%BE%93%E7%BA%BF%E5%8F%8D%E5%B0%84%E4%B8%8E%E6%B3%A2%E5%BD%A2%E5%8F%A0%E5%8A%A0.md) 从电压、电流边界条件出发，比较反射波的方向、幅值、频率与多次反射过程。
+
 返回 [专题索引](README.md)。所有新增图为原创教学图；已明确列出计算假设，未进行真实 PCB、IBIS 或 EMI 的实测验证。
 
 ---
