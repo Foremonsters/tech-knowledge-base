@@ -2,6 +2,10 @@
 
 按日期记录笔记和资源的新增、补充、修订。历史日期保留；同日更新合并。
 
+## 2026-12-30
+
+- 新增高速 PCB 第 08 章[过孔结构与高频设计](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/08-%E8%BF%87%E5%AD%94%E7%BB%93%E6%9E%84%E4%B8%8E%E9%AB%98%E9%A2%91%E8%AE%BE%E8%AE%A1.md)：基于 Phil's Lab #77 截图及配套作者文章，按六类过孔设计知识组织，补充参考平面、回流、寄生参数及定量教学表。新增八幅原创 SVG：[过孔结构](assets/images/pcb-via-anatomy.svg)、[信号寄生模型](assets/images/pcb-signal-via-model.svg)、[电源并联过孔](assets/images/pcb-power-via-parallel.svg)、[回流转换](assets/images/pcb-transfer-via-return.svg)、[参考面切换](assets/images/pcb-via-reference-change.svg)、[地缝合](assets/images/pcb-ground-stitching.svg)、[屏蔽围栏](assets/images/pcb-via-fence.svg)、[反焊盘空洞](assets/images/pcb-via-antipad-voiding.svg)。更新首页、专题索引、第 05 章关联入口及视频收藏，保留历史日期。
+
 ## 2026-12-29
 
 - 补充高速 PCB 第 04 章[传输线与受控阻抗：差分阻抗、3H 间距与串扰](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/04-%E4%BC%A0%E8%BE%93%E7%BA%BF%E4%B8%8E%E5%8F%97%E6%8E%A7%E9%98%BB%E6%8A%97.md)，新增[差分对间距几何](assets/images/pcb-differential-pair-spacing.svg)、[参考平面高度与电磁场扩展](assets/images/pcb-reference-plane-field-spread.svg)、[差分阻抗耦合曲线](assets/images/pcb-differential-impedance-ratio.svg)三幅原创图；扩充静态参数表及离线计算器，更新分类索引。
