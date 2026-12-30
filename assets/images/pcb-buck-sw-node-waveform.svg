@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 520" role="img" aria-labelledby="t d">
+<title id="t">同步 Buck 开关节点与电压波形</title><desc id="d">左侧是同步 Buck 电路，两个开关交替导通；右侧是 SW 节点在零伏与十二伏之间切换的示意波形，边沿很快。</desc><style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",Arial,sans-serif;fill:#26374b}.title{font-weight:700;font-size:26px}.h{font-weight:700;font-size:20px}.label{font-size:16px}.sm{font-size:14px}.xs{font-size:12px}.muted{fill:#5e7084}.wire{fill:none;stroke:#334155;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.sw{fill:#d88935;stroke:#a95e1a;stroke-width:1.5}.power{fill:#d8ebf9;stroke:#3779ad;stroke-width:1.6}.gnd{fill:#38866e}.e{fill:none;stroke:#337fc4;stroke-width:2;stroke-linecap:round}.m{fill:none;stroke:#b64d63;stroke-width:2;stroke-linecap:round}</style><defs><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#337fc4"/></marker><marker id="mag" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b64d63"/></marker><marker id="ora" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#d88935"/></marker></defs>
+<rect width="1050" height="520" rx="16" fill="white"/>
+<text x="525" y="40" text-anchor="middle" class="title">为什么 SW 节点具有很大的 dV/dt？</text>
+<text x="525" y="67" text-anchor="middle" class="sm muted">同步 Buck 降压电路 · 假设 Vin = 12 V · 理想化示意</text>
+<rect x="22" y="86" width="525" height="372" rx="12" fill="#f5f8fb" stroke="#dbe4ed"/>
+<rect x="559" y="86" width="469" height="372" rx="12" fill="#f5f8fb" stroke="#dbe4ed"/>
+<text x="284" y="113" text-anchor="middle" class="h">电路：两个 MOSFET 交替导通</text>
+<rect x="90" y="134" width="213" height="265" rx="10" fill="#b64d63" fill-opacity=".045" stroke="#b64d63" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M66 151 H258 V181 M258 222 V252 H316 M258 252 V283 M258 324 V387 H66 M115 151 V238 M115 255 V387" class="wire"/>
+<path d="M95 238 H135 M95 255 H135" class="wire"/>
+<rect x="231" y="181" width="54" height="41" rx="5" class="power"/><text x="258" y="207" text-anchor="middle" class="label" font-weight="700">Q1</text>
+<rect x="231" y="283" width="54" height="41" rx="5" class="power"/><text x="258" y="309" text-anchor="middle" class="label" font-weight="700">Q2</text>
+<path d="M258 252 H316" stroke="#d88935" stroke-width="5" stroke-linecap="round"/>
+<circle cx="258" cy="252" r="6" fill="#d88935"/>
+<path d="M316 252 q10 -20 20 0 q10 -20 20 0 q10 -20 20 0 q10 -20 20 0 H505 M436 252 V308 M418 308 H454 M418 324 H454 M436 324 V387 M486 252 V283 L478 290 L494 301 L478 312 L494 323 L486 330 V387 M258 387 H505" class="wire"/>
+<circle cx="436" cy="252" r="4" fill="#334155"/>
+<text x="66" y="143" class="sm">VIN</text><text x="143" y="249" class="label">CIN</text><text x="287" y="243" class="label" font-weight="700" style="fill:#a95e1a">SW</text>
+<text x="356" y="226" text-anchor="middle" class="label">L</text><text x="505" y="242" text-anchor="end" class="sm">VOUT</text>
+<text x="436" y="349" text-anchor="middle" class="xs">COUT</text><text x="511" y="307" text-anchor="middle" class="xs">RL</text>
+<text x="66" y="409" class="sm">GND</text>
+
+<text x="185" y="427" text-anchor="middle" class="sm" style="fill:#a33e55">虚线框：快速换流回路涉及的 CIN、Q1、Q2</text>
+<text x="185" y="447" text-anchor="middle" class="xs muted">是两状态电流路径的差额，不是 Q1、Q2 同时导通</text>
+<text x="793" y="113" text-anchor="middle" class="h">波形：快速上升沿与下降沿</text>
+<path d="M618 137 V347 H1007" class="wire"/>
+<path d="M618 163 H1007 M618 331 H1007" stroke="#d6e0e9" stroke-dasharray="5 4"/>
+<text x="610" y="168" text-anchor="end" class="sm">12 V</text><text x="610" y="335" text-anchor="end" class="sm">0 V</text><text x="1006" y="365" text-anchor="end" class="sm">t</text><text x="624" y="133" class="sm">VSW</text>
+<path d="M618 331 H646 L653 163 H707 L714 331 H764 L771 163 H827 L834 331 H883 L890 163 H946 L953 331 H1006" fill="none" stroke="#d88935" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<ellipse cx="650" cy="245" rx="16" ry="88" fill="none" stroke="#c74b49" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M664 233 L724 209" stroke="#c74b49" stroke-width="1.8" fill="none"/>
+<rect x="722" y="192" width="273" height="36" rx="6" fill="#fff4e8"/>
+<text x="858" y="215" text-anchor="middle" class="sm" style="fill:#a95e1a">边沿假设 2 ns：12 V / 2 ns = 6 V/ns</text>
+<rect x="584" y="380" width="213" height="53" rx="8" fill="#e7f1fa"/><text x="690.5" y="401" text-anchor="middle" class="sm">Q1 导通 · Q2 截止</text><text x="690.5" y="421" text-anchor="middle" class="label" font-weight="700">VSW ≈ VIN</text>
+<rect x="806" y="380" width="197" height="53" rx="8" fill="#e7f1fa"/><text x="904.5" y="401" text-anchor="middle" class="sm">Q1 截止 · Q2 导通</text><text x="904.5" y="421" text-anchor="middle" class="label" font-weight="700">VSW ≈ 0 V</text>
+<text x="525" y="494" text-anchor="middle" class="sm muted">关键是边沿变化率，而非仅仅看开关频率；实测波形还可能有过冲和振铃。</text>
+</svg>

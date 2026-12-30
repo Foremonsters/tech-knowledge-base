@@ -4,6 +4,8 @@
 
 ## 2026-12-30
 
+- 补充[布线优先级/电源网络：SW 节点与两种主要干扰](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/%E5%B8%83%E7%BA%BF%E4%BC%98%E5%85%88%E7%BA%A7/%E7%94%B5%E6%BA%90%E7%BD%91%E7%BB%9C.md)，新增[同步 Buck 开关波形](assets/images/pcb-buck-sw-node-waveform.svg)、[高 dv/dt 与高 di/dt 干扰对照](assets/images/pcb-switching-noise-dvdt-didt.svg)、[开关电源布局优劣对照](assets/images/pcb-buck-layout-two-noise-mechanisms.svg)三幅原创 SVG；补充耦合公式、示例与输入侧快速换流回路说明，更新分类索引。
+
 - 新建高速 PCB 下级目录[布线优先级](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/%E5%B8%83%E7%BA%BF%E4%BC%98%E5%85%88%E7%BA%A7/README.md)：独立整理电源网络、GND 网络、高速差分信号、高速时钟、DDR 总线、微弱模拟信号、普通 GPIO 七类短笔记；配套七张原创高清中文 PNG，解释各类网络的优先布线约束及物理原因，附检查清单、关联章节及厂商参考；更新首页与高速 PCB 专题索引。
 
 - 新增高速 PCB 第 11 章[PCB走线设计入门](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/11-PCB%E8%B5%B0%E7%BA%BF%E8%AE%BE%E8%AE%A1%E5%85%A5%E9%97%A8.md)：依据 Phil's Lab #112 英文自动字幕，按初学者的概念顺序整理走线几何、RLC、供电回路、受控阻抗、延时匹配与布线检查，新增五幅原创高清 PNG 图；示例注明模型和适用范围，更新首页、专题索引、视频资源及第 01、06 章关联入口。

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 590" role="img" aria-labelledby="t d">
+<title id="t">高 dv/dt 节点与高 di/dt 回路的两类主要干扰机制</title><desc id="d">左为开关节点铜皮通过寄生电容耦合到反馈线；右为快速电流回路通过磁场耦合干扰邻近回路，并通过自身寄生电感引起电压尖峰。两个机制的主要布局措施分别是控制节点铜皮和压缩回路面积。</desc><style>text{font-family:"Microsoft YaHei","Noto Sans CJK SC","PingFang SC",Arial,sans-serif;fill:#26374b}.title{font-weight:700;font-size:26px}.h{font-weight:700;font-size:20px}.label{font-size:16px}.sm{font-size:14px}.xs{font-size:12px}.muted{fill:#5e7084}.wire{fill:none;stroke:#334155;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}.sw{fill:#d88935;stroke:#a95e1a;stroke-width:1.5}.power{fill:#d8ebf9;stroke:#3779ad;stroke-width:1.6}.gnd{fill:#38866e}.e{fill:none;stroke:#337fc4;stroke-width:2;stroke-linecap:round}.m{fill:none;stroke:#b64d63;stroke-width:2;stroke-linecap:round}</style><defs><marker id="blue" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#337fc4"/></marker><marker id="mag" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#b64d63"/></marker><marker id="ora" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7Z" fill="#d88935"/></marker></defs>
+<rect width="1050" height="590" rx="16" fill="#fff"/>
+<text x="525" y="38" class="title" text-anchor="middle">开关电源的两种主要干扰：不要混淆两个“面积”</text>
+<text x="525" y="65" class="sm muted" text-anchor="middle">同一开关电路可能同时存在两种机理，下面分开理解。</text>
+<rect x="24" y="88" width="495" height="445" rx="14" fill="#f0f7fc" stroke="#bdd6eb"/><rect x="531" y="88" width="495" height="445" rx="14" fill="#fcf3f4" stroke="#e9c9d0"/>
+<text x="271.5" y="120" class="h" text-anchor="middle" style="fill:#2369a6">① 高 dv/dt：电场 / 电容耦合</text>
+<text x="778.5" y="120" class="h" text-anchor="middle" style="fill:#a33e55">② 高 di/dt：磁场 / 电感耦合</text>
+<rect x="69" y="153" width="405" height="118" rx="9" fill="#e3eef7"/>
+<rect x="108" y="154" width="326" height="18" rx="3" class="sw"/>
+<text x="271" y="147" text-anchor="middle" class="sm" font-weight="700" style="fill:#a95e1a">SW 铜皮：电压边沿很快</text>
+<rect x="145" y="258" width="252" height="13" rx="3" fill="#4086be"/>
+<text x="271.5" y="295" text-anchor="middle" class="sm" style="fill:#2369a6">邻近导体，例如 FB 反馈线</text>
+<g class="e" marker-end="url(#blue)">
+<path d="M146 175 Q140 216 159 255"/><path d="M195 175 L195 255"/><path d="M244 175 L244 255"/><path d="M294 175 L294 255"/><path d="M343 175 L343 255"/><path d="M395 175 Q402 216 387 255"/>
+</g>
+<rect x="209" y="202" width="125" height="30" rx="6" fill="#fff" stroke="#98bfdc"/><text x="271.5" y="222" text-anchor="middle" class="sm" font-weight="700" style="fill:#2369a6">寄生电容 Cp</text>
+<text x="271.5" y="330" class="label" text-anchor="middle">Cp ≈ εA/d（平行板直觉）</text>
+<text x="271.5" y="362" class="h" text-anchor="middle" style="fill:#2369a6">iC = Cp · d(VSW − Vvictim)/dt</text>
+<text x="271.5" y="392" class="sm" text-anchor="middle">有效重叠面积大、间隔小 → 耦合更明显</text>
+<rect x="55" y="421" width="433" height="88" rx="8" fill="#fff" stroke="#bdd6eb"/>
+<text x="271.5" y="447" text-anchor="middle" class="label" font-weight="700" style="fill:#2369a6">主要控制：SW 节点铜皮面积</text>
+<text x="271.5" y="472" text-anchor="middle" class="sm">适度缩小 SW 铜皮，远离敏感信号</text>
+<text x="271.5" y="493" text-anchor="middle" class="sm">同层保持隔离，相邻层避免不必要重叠</text>
+<path d="M585 186 H765 V278 H585 Z" class="m" stroke-width="4" marker-end="url(#mag)"/>
+<path d="M620 186 H724" class="m" stroke-width="3.3" marker-end="url(#mag)"/>
+<path d="M772 232 H798" class="m" stroke-dasharray="3 4"/>
+<path d="M861 188 H971 V276 H861 Z" stroke="#4086be" fill="none" stroke-width="3"/>
+<g fill="#fff3f5" stroke="#b64d63" stroke-width="1.8">
+<ellipse cx="675" cy="232" rx="28" ry="13"/><ellipse cx="675" cy="232" rx="47" ry="26"/><ellipse cx="675" cy="232" rx="67" ry="38"/>
+</g>
+<path d="M739 216 C794 158 841 168 915 230 C843 291 793 302 739 248" class="m" stroke-dasharray="5 5" marker-end="url(#mag)" opacity=".85"/>
+<g class="sm" text-anchor="middle">
+<text x="675" y="173" font-weight="700" style="fill:#a33e55">快速换流回路 i(t)</text>
+<text x="916" y="173" font-weight="700" style="fill:#2369a6">受扰回路</text>
+<text x="816" y="309" style="fill:#a33e55">磁通变化 / 互感 M</text>
+</g>
+<text x="778.5" y="330" class="label" text-anchor="middle">自身寄生电感：vL = Lp · di/dt</text>
+<text x="778.5" y="362" class="h" text-anchor="middle" style="fill:#a33e55">相邻感应电压：vM = M · di/dt</text>
+<text x="778.5" y="392" class="sm" text-anchor="middle">电流切换快 → 尖峰、振铃、磁场耦合</text>
+<rect x="562" y="421" width="433" height="88" rx="8" fill="#fff" stroke="#e9c9d0"/>
+<text x="778.5" y="447" text-anchor="middle" class="label" font-weight="700" style="fill:#a33e55">主要控制：高频电流回路面积</text>
+<text x="778.5" y="472" text-anchor="middle" class="sm">输入去耦电容靠近开关管，路径短而宽</text>
+<text x="778.5" y="493" text-anchor="middle" class="sm">减小回路寄生电感与向外磁场耦合</text>
+<text x="525" y="565" text-anchor="middle" class="sm muted">场线仅为耦合机制示意；并非电磁场仿真、磁通等值线或串扰测量数据。</text>
+</svg>
