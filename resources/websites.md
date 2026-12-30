@@ -39,3 +39,11 @@
 
 ---
 *更新时间：2026-12-29（北京时间）*
+
+### 数字边沿与 EMI/SI 综合设计
+
+- [IBIS Open Forum — IBIS Modeling Cookbook §5.1.3.10](https://www.ibis.org/cookbook/cookbook-v4.pdf#page=57)：核查 [Ramp] 的 20%–80% 电压摆幅、时间、负载和波形表。
+- [Phil Salmony — High-Speed PCB Design Tips and Guidelines](https://resources.altium.com/p/high-speed-pcb-design-tips)：从边沿时间和临界长度理解参考平面、叠层、受控阻抗和间距。
+- 视频关联笔记与经验公式核算：[数字边沿与EMI/SI设计方法](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/09-%E6%95%B0%E5%AD%97%E8%BE%B9%E6%B2%BF%E4%B8%8EEMI-SI%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95.md)。
+
+*更新时间：2026-12-30（北京时间）*

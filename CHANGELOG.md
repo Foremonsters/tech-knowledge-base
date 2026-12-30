@@ -4,6 +4,8 @@
 
 ## 2026-12-30
 
+- 新增高速 PCB 第 09 章[数字边沿与EMI/SI设计方法](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/09-%E6%95%B0%E5%AD%97%E8%BE%B9%E6%B2%BF%E4%B8%8EEMI-SI%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95.md)：依据 Phil's Lab #64 技术讲解字幕和关键幻灯片，整理时间轴、场与微带/带状线、数字边沿、IBIS、临界长度、端接、叠层及 EMI/SI 设计检查；重新核算视频内外层临界长度示例，纠正 35/41 mm 的对应关系。新增七幅原创 SVG：[场线对比](assets/images/pcb-emi-microstrip-stripline-fields.svg)、[边沿与关注频率](assets/images/pcb-emi-edge-bandwidth.svg)、[IBIS 时间定义](assets/images/pcb-emi-ibis-ramp.svg)、[临界长度](assets/images/pcb-emi-critical-length.svg)、[四层叠层](assets/images/pcb-emi-stackup-four-layer.svg)、[端接拓扑](assets/images/pcb-emi-termination-topologies.svg)、[端接波形](assets/images/pcb-emi-termination-waveforms.svg)。更新首页、专题索引、资源与关联章节入口。
+
 - 新增高速 PCB 第 08 章[过孔结构与高频设计](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/08-%E8%BF%87%E5%AD%94%E7%BB%93%E6%9E%84%E4%B8%8E%E9%AB%98%E9%A2%91%E8%AE%BE%E8%AE%A1.md)：基于 Phil's Lab #77 截图及配套作者文章，按六类过孔设计知识组织，补充参考平面、回流、寄生参数及定量教学表。新增八幅原创 SVG：[过孔结构](assets/images/pcb-via-anatomy.svg)、[信号寄生模型](assets/images/pcb-signal-via-model.svg)、[电源并联过孔](assets/images/pcb-power-via-parallel.svg)、[回流转换](assets/images/pcb-transfer-via-return.svg)、[参考面切换](assets/images/pcb-via-reference-change.svg)、[地缝合](assets/images/pcb-ground-stitching.svg)、[屏蔽围栏](assets/images/pcb-via-fence.svg)、[反焊盘空洞](assets/images/pcb-via-antipad-voiding.svg)。更新首页、专题索引、第 05 章关联入口及视频收藏，保留历史日期。
 
 ## 2026-12-29
@@ -32,3 +34,5 @@
 *更新时间：2026-12-27（北京时间）*
 
 *更新时间：2026-12-29（北京时间）*
+
+*更新时间：2026-12-30（北京时间）*

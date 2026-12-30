@@ -32,4 +32,10 @@
 | [Phil's Lab #77：PCB Vias 101](https://www.youtube.com/watch?v=WPT96w3eLAM) | 过孔尺寸、供电、换层回流、缝合与平面空洞；依据截图与作者配套文章整理，视频待完整观看 | [过孔结构与高频设计](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/08-%E8%BF%87%E5%AD%94%E7%BB%93%E6%9E%84%E4%B8%8E%E9%AB%98%E9%A2%91%E8%AE%BE%E8%AE%A1.md) |
 
 
+### EMI/SI 综合设计（补充）
+
+| 视频 | 看点 | 对应笔记 |
+|---|---|---|
+| [Phil's Lab #64：PCB Design for EMI and Signal Integrity](https://www.youtube.com/watch?v=VtzPL8wQ8-E)（19:05） | 已阅读技术讲解段落的英文转录并核对部分幻灯片，包含 IBIS、临界长度、叠层与端接；临界长度示例有内外层数值对调，笔记已核算 | [数字边沿与EMI/SI设计方法](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/09-%E6%95%B0%E5%AD%97%E8%BE%B9%E6%B2%BF%E4%B8%8EEMI-SI%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95.md) |
+
 *更新时间：2026-12-30（北京时间）*
