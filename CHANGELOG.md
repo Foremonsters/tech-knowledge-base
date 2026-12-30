@@ -4,6 +4,8 @@
 
 ## 2026-12-30
 
+- 新增高速 PCB 第 11 章[PCB走线设计入门](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/11-PCB%E8%B5%B0%E7%BA%BF%E8%AE%BE%E8%AE%A1%E5%85%A5%E9%97%A8.md)：依据 Phil's Lab #112 英文自动字幕，按初学者的概念顺序整理走线几何、RLC、供电回路、受控阻抗、延时匹配与布线检查，新增五幅原创高清 PNG 图；示例注明模型和适用范围，更新首页、专题索引、视频资源及第 01、06 章关联入口。
+
 - 新增高速 PCB 第 10 章[传输线反射与波形叠加](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/10-%E4%BC%A0%E8%BE%93%E7%BA%BF%E5%8F%8D%E5%B0%84%E4%B8%8E%E6%B3%A2%E5%BD%A2%E5%8F%A0%E5%8A%A0.md)：根据学习问答整理负载边界条件、反射系数正负、负载阻抗、反射功率、同频正弦波叠加与多次反射；新增五幅原创高清 PNG 图（预渲染中文和数学标签），复用第 09 章的理想波形对比；更新首页、专题索引和第 04、09 章关联入口。
 
 - 新增高速 PCB 第 09 章[数字边沿与EMI/SI设计方法](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/09-%E6%95%B0%E5%AD%97%E8%BE%B9%E6%B2%BF%E4%B8%8EEMI-SI%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95.md)：依据 Phil's Lab #64 技术讲解字幕和关键幻灯片，整理时间轴、场与微带/带状线、数字边沿、IBIS、临界长度、端接、叠层及 EMI/SI 设计检查；重新核算视频内外层临界长度示例，纠正 35/41 mm 的对应关系。新增七幅原创 SVG：[场线对比](assets/images/pcb-emi-microstrip-stripline-fields.svg)、[边沿与关注频率](assets/images/pcb-emi-edge-bandwidth.svg)、[IBIS 时间定义](assets/images/pcb-emi-ibis-ramp.svg)、[临界长度](assets/images/pcb-emi-critical-length.svg)、[四层叠层](assets/images/pcb-emi-stackup-four-layer.svg)、[端接拓扑](assets/images/pcb-emi-termination-topologies.svg)、[端接波形](assets/images/pcb-emi-termination-waveforms.svg)。更新首页、专题索引、资源与关联章节入口。

@@ -38,4 +38,10 @@
 |---|---|---|
 | [Phil's Lab #64：PCB Design for EMI and Signal Integrity](https://www.youtube.com/watch?v=VtzPL8wQ8-E)（19:05） | 已阅读技术讲解段落的英文转录并核对部分幻灯片，包含 IBIS、临界长度、叠层与端接；临界长度示例有内外层数值对调，笔记已核算 | [数字边沿与EMI/SI设计方法](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/09-%E6%95%B0%E5%AD%97%E8%BE%B9%E6%B2%BF%E4%B8%8EEMI-SI%E8%AE%BE%E8%AE%A1%E6%96%B9%E6%B3%95.md) |
 
+### PCB 走线基础（补充）
+
+| 视频 | 看点 | 对应笔记 |
+|---|---|---|
+| [Phil's Lab #112：PCB Traces 101](https://www.youtube.com/watch?v=xEVntmYLARw)（30:18） | 已阅读英文自动字幕；走线几何、寄生 RLC、供电、阻抗、等时匹配与布线建议 | [PCB走线设计入门](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/11-PCB%E8%B5%B0%E7%BA%BF%E8%AE%BE%E8%AE%A1%E5%85%A5%E9%97%A8.md) |
+
 *更新时间：2026-12-30（北京时间）*
