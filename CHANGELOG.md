@@ -2,6 +2,10 @@
 
 按日期记录笔记和资源的新增、补充、修订。历史日期保留；同日更新合并。
 
+## 2026-12-31
+
+- 新增 AI 与工具专题 [ChatGPT / Codex 接入嘉立创 EDA：只读 MCP 的完整实践](ai-and-tools/easyeda-mcp/README.md)：实测记录 Gateway 配对、localhost 隔离、插件 stdio 路径校验、会话工具未发现、全局注册与多编辑器定位；新增[原创链路图](assets/images/easyeda-mcp-readonly-architecture.svg)、[只读适配器](ai-and-tools/easyeda-mcp/mcp-readonly.mjs)、[本机自检](ai-and-tools/easyeda-mcp/verify-mcp-host.mjs)。更新首页、AI 与工具索引和高速 PCB 关联入口；仅公开去标识的技术记录，不含认证信息或工程数据。
+
 ## 2026-12-30
 
 - 补充[布线优先级/电源网络：SW 节点与两种主要干扰](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/%E5%B8%83%E7%BA%BF%E4%BC%98%E5%85%88%E7%BA%A7/%E7%94%B5%E6%BA%90%E7%BD%91%E7%BB%9C.md)，新增[同步 Buck 开关波形](assets/images/pcb-buck-sw-node-waveform.svg)、[高 dv/dt 与高 di/dt 干扰对照](assets/images/pcb-switching-noise-dvdt-didt.svg)、[开关电源布局优劣对照](assets/images/pcb-buck-layout-two-noise-mechanisms.svg)三幅原创 SVG；补充耦合公式、示例与输入侧快速换流回路说明，更新分类索引。
@@ -44,3 +48,5 @@
 *更新时间：2026-12-29（北京时间）*
 
 *更新时间：2026-12-30（北京时间）*
+
+*更新时间：2026-12-31（北京时间）*
