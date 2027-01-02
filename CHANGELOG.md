@@ -2,6 +2,10 @@
 
 按日期记录笔记和资源的新增、补充、修订。历史日期保留；同日更新合并。
 
+## 2027-01-03
+
+- 新建高速 PCB 下级目录“信号完整性”，新增[PCB 差分对设计基础](%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/PCB%E5%B7%AE%E5%88%86%E5%AF%B9%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80.md)：依据 Phil's Lab #83 英文转录梳理差分信号、参考平面、差分阻抗、线宽线距、等时和端接，补充 BGA 扇出，配套七幅原创 SVG 与视频时间索引。更新首页、专题索引和视频资源。
+
 ## 2026-12-31
 
 - 新增 AI 与工具专题 [ChatGPT / Codex 接入嘉立创 EDA：只读 MCP 的完整实践](ai-and-tools/easyeda-mcp/README.md)：实测记录 Gateway 配对、localhost 隔离、插件 stdio 路径校验、会话工具未发现、全局注册与多编辑器定位；新增[原创链路图](assets/images/easyeda-mcp-readonly-architecture.svg)、[只读适配器](ai-and-tools/easyeda-mcp/mcp-readonly.mjs)、[本机自检](ai-and-tools/easyeda-mcp/verify-mcp-host.mjs)。更新首页、AI 与工具索引和高速 PCB 关联入口；仅公开去标识的技术记录，不含认证信息或工程数据。
@@ -50,3 +54,5 @@
 *更新时间：2026-12-30（北京时间）*
 
 *更新时间：2026-12-31（北京时间）*
+
+*更新时间：2027-01-03（北京时间）*

@@ -45,3 +45,11 @@
 | [Phil's Lab #112：PCB Traces 101](https://www.youtube.com/watch?v=xEVntmYLARw)（30:18） | 已阅读英文自动字幕；走线几何、寄生 RLC、供电、阻抗、等时匹配与布线建议 | [PCB走线设计入门](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/11-PCB%E8%B5%B0%E7%BA%BF%E8%AE%BE%E8%AE%A1%E5%85%A5%E9%97%A8.md) |
 
 *更新时间：2026-12-30（北京时间）*
+
+### 差分对设计
+
+| 视频 | 看点 | 对应笔记 |
+|---|---|---|
+| [Phil's Lab #83：PCB Differential Pair Design Basics](https://www.youtube.com/watch?v=xwrdvhm4vgw)（21:51） | 依据英文转录整理；重点关注参考平面、阻抗求解、等时与端接 | [PCB 差分对设计基础](../%E9%AB%98%E9%80%9FPCB%E4%B8%8E%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/%E4%BF%A1%E5%8F%B7%E5%AE%8C%E6%95%B4%E6%80%A7/PCB%E5%B7%AE%E5%88%86%E5%AF%B9%E8%AE%BE%E8%AE%A1%E5%9F%BA%E7%A1%80.md) |
+
+*更新时间：2027-01-03（北京时间）*
